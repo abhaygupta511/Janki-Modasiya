@@ -4,6 +4,7 @@ Portfolio website for Janki Modasiya, SEO Specialist & Organic Growth Strategist
 
 ## What's inside
 - `index.html` — the complete website in one self-contained file (3D hero, scroll-following robot guide, case studies with real before/after screenshots, AI Search section, USA/Canada market selector, photo, downloadable CV, experience timeline)
+- `assets/og-preview.jpg` — link-preview image for WhatsApp/LinkedIn sharing
 - `.nojekyll` — tells GitHub Pages to serve the site as-is
 
 ## Publish on GitHub Pages
